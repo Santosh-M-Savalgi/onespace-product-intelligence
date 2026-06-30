@@ -1,0 +1,67 @@
+# =========================
+# Dataset
+# =========================
+kaggle/
+data/raw/
+data/processed/
+
+# Ignore large datasets
+*.zip
+*.tar
+*.tar.gz
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# Environment variables
+# =========================
+.env
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Model checkpoints
+# =========================
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.claude
+
+# =========================
+# Streamlit cache
+# =========================
+.streamlit/cache/
+
+# =========================
+# Kaggle credentials
+# =========================
+kaggle.json

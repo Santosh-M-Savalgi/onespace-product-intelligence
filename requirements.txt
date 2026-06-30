@@ -1,0 +1,19 @@
+# Product Intelligence System — Advanced Features
+# Core CLIP + vector search stack (§1 of build spec)
+transformers
+torch            # install the CUDA build from https://download.pytorch.org/whl/cuXXX for GPU
+faiss-cpu
+pandas
+numpy
+scikit-learn
+networkx
+matplotlib
+ipywidgets
+tqdm
+pillow
+pyarrow          # parquet cache for metadata
+streamlit        # web UI (app/) over the product_intel package
+
+# Optional (enable only if the GenAI-assisted layers are turned on)
+# google-generativeai
+# hdbscan
